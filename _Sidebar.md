@@ -1,0 +1,28 @@
+**[Home](Home)**
+
+**Start**
+- [Getting started](Getting-started)
+- [The bar](The-bar)
+
+**Tools**
+- [Calendar](Calendar)
+  - [Accounts and calendars](Accounts-and-calendars)
+  - [Travel time](Travel-time)
+- [Countdown](Countdown)
+- [Now playing](Now-playing)
+- [Clipboard](Clipboard)
+- [Journal](Journal)
+- [File tray](File-tray)
+- [Recorder](Recorder)
+- [Library and transcripts](Library-and-transcripts)
+- [Audio devices](Audio-devices)
+
+**More**
+- [Keyboard shortcuts](Keyboard-shortcuts)
+- [Updates](Updates)
+- [Privacy and your data](Privacy-and-data)
+- [Troubleshooting](Troubleshooting)
+
+---
+🌐 [brim.ghiboz.com](https://brim.ghiboz.com)
+⬇️ [Download](https://github.com/ghiboz/BrimApp/releases)
