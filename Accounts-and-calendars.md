@@ -2,7 +2,7 @@
 
 Brim reads your events and tasks from the services you already use. It only **reads** (the one exception: ticking a Todoist task completes it), and passwords and tokens stay **encrypted on your PC**.
 
-They're in the **Calendars and tasks** page of the [Settings](Settings): click the **⚙** in the Calendar panel, or choose **Accounts and calendars…** in the notification area menu.
+They're in the **Calendars and tasks** page of the [Settings](Settings): click the **⚙** in the Calendar panel, or choose **Settings…** in the notification area menu and go to **Calendars and tasks**.
 
 ## Adding an account
 

@@ -30,10 +30,10 @@ If Brim was started **as administrator** (for example from a terminal opened as 
 ## Calendar
 
 **An account shows an error**
-The password or the access may have expired, or been revoked. Open **Accounts and calendars**, remove the account and add it again. For iCloud you need an **app-specific password**, not your Apple ID password. See [Accounts and calendars](Accounts-and-calendars).
+The password or the access may have expired, or been revoked. Open **Settings → Calendars and tasks**, remove the account and add it again. For iCloud you need an **app-specific password**, not your Apple ID password. See [Accounts and calendars](Accounts-and-calendars).
 
 **An event is missing**
-Check that its calendar is ticked in **Accounts and calendars**, then press **↻**. Brim refreshes every 5 minutes.
+Check that its calendar is ticked in **Settings → Calendars and tasks**, then press **↻**. Brim refreshes every 5 minutes.
 
 **No travel time**
 You need a TomTom key ([Travel time](Travel-time)); the event needs a real address (not "Online" or a video call); it must start within 18 hours. With **public transport** there's only the Google Maps link.

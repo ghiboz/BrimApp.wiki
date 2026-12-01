@@ -41,7 +41,7 @@ Only for what you ask it to do:
 | Models | Hugging Face, GitHub | a download, the first time you use them |
 | Updates | GitHub | a check of the latest release, then the download |
 
-You can disconnect any account from **Accounts and calendars**, remove the TomTom key from **Travel time**, and turn off automatic updates from the notification area menu.
+You can disconnect any account from **Settings → Calendars and tasks**, remove the TomTom key from **Travel time**, and turn off automatic updates from the notification area menu.
 
 ## Permissions
 

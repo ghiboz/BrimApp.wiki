@@ -49,7 +49,7 @@ They sit at the top as chips, with **"all day"**.
 ## Refreshing
 
 - Brim refreshes **every 5 minutes**, when the day changes, and when you click **↻**.
-- The bottom line says when it was last updated; if an account has a problem, it says so (the details are in **Accounts and calendars**).
+- The bottom line says when it was last updated; if an account has a problem, it says so (the details are in **Settings → Calendars and tasks**).
 
 ## Buttons at the top of the panel
 

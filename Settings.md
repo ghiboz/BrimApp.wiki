@@ -16,7 +16,6 @@ All of Brim's settings are in one window, with a page for each subject on the le
 | Clipboard → ⚙ | Clipboard |
 | Recorder → ⚙ | Recorder |
 | Library → **Options…** | Library |
-| Notification area → **Accounts and calendars…** | Calendars and tasks |
 
 If the window is already open, it comes to the front on the page you asked for.
 

@@ -32,7 +32,6 @@ Brim lives next to the clock, in the notification area (you may find it under th
   - **Show the bar**
   - **Pin the bar to the edge**, **Pinned: reserve screen space**, **Left edge** / **Right edge**
   - **Settings…** — see [Settings](Settings)
-  - **Accounts and calendars…**
   - **Start with Windows**
   - the update items (see [Updates](Updates))
   - **Quit Brim**
