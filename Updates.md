@@ -25,7 +25,9 @@ Right-click Brim's icon in the notification area:
 | **Check for updates** | checks now and tells you the result |
 | **Update automatically** | on by default; off = Brim only tells you that there's a new version |
 
-The version you're running is at the top of the bar's menu (click the Brim logo).
+The same controls are in [Settings](Settings) → **Updates**: **Update automatically**, **Check now**, and **Restart to update** when a new version is ready.
+
+The version you're running is at the top of the bar's menu (click the Brim logo) and in Settings → General.
 
 ## Good to know
 

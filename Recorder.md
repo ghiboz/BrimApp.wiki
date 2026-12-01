@@ -11,9 +11,9 @@ Records your **microphone** and, at the same time, the **sound of your PC** — 
 
 **Win+Alt+R** starts and stops from anywhere. If another app already uses it (often the Xbox Game Bar), the panel tells you.
 
-## What it records: the microphone menu
+## What it records
 
-The microphone button in the panel opens a menu:
+You choose it in [Settings](Settings) → **Recorder** (the ⚙ in the Recorder panel), or quickly from the microphone button in the panel. Changes apply from the next recording.
 
 - **Choose the microphone**.
 - **Also record system audio (calls, videos)** — on by default. What your PC plays goes on a second track and is mixed in at the end.

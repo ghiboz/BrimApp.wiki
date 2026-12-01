@@ -56,5 +56,5 @@ They sit at the top as chips, with **"all day"**.
 | | |
 |---|---|
 | ↻ | refresh now |
-| 🚗 | [Travel time](Travel-time) settings |
-| ⚙ | [Accounts and calendars](Accounts-and-calendars) |
+| 🚗 | [Settings](Settings) → Travel time |
+| ⚙ | [Settings](Settings) → Calendars and tasks ([accounts](Accounts-and-calendars)) |

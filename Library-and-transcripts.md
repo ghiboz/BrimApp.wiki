@@ -21,7 +21,7 @@ To transcribe, Brim needs the **speech model**, downloaded once (a banner in the
 | **Who speaks** | pyannote + CAM++ · 35 MB | — |
 | **Summaries** | Qwen3.5 9B · 6.2 GB, graphics card with 8 GB or more | Qwen3.5 4B · 2.8 GB, smaller graphics cards or the processor alone |
 
-You choose them in **Options** (see below). With a graphics card, transcription and summaries are many times faster.
+You choose them in the options (see below). With a graphics card, transcription and summaries are many times faster.
 
 ## Transcribing
 
@@ -61,7 +61,7 @@ The search box looks inside **all transcripts**: words match as the beginning of
 
 ## Options
 
-**Options** at the bottom of the list (folded, to leave room for the list):
+**Options…** at the bottom of the list opens the [Settings](Settings) on the **Library** page:
 
 | Option | |
 |---|---|

@@ -18,6 +18,7 @@
 - [Audio devices](Audio-devices)
 
 **More**
+- [Settings](Settings)
 - [Keyboard shortcuts](Keyboard-shortcuts)
 - [Updates](Updates)
 - [Privacy and your data](Privacy-and-data)

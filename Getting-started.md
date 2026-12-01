@@ -20,7 +20,7 @@ The first time, Windows may show a blue **"Windows protected your PC"** window (
 1. **Find the bar.** Move the mouse to the **right edge** of the screen and rest it there for a moment: the bar slides in. Move the mouse away and it slides out. A thin blue line near the edge shows where it is.
 2. **Open a tool.** Click an icon on the bar: its panel opens next to it. **Esc** or a click outside closes it.
 3. **Pin it, if you like.** The pin at the bottom of the bar keeps it always open. By default a pinned bar **reserves its strip of screen**, like the taskbar, so windows and desktop icons move aside. → [The bar](The-bar)
-4. **Connect your calendar.** Open the Calendar and click the gear → **+ Google**, **+ iCloud**, **+ iCal calendar** or **+ Todoist**. → [Accounts and calendars](Accounts-and-calendars)
+4. **Connect your calendar.** Open the Calendar and click the gear: the [Settings](Settings) open on **Calendars and tasks**. Choose **+ Google**, **+ iCloud**, **+ iCal calendar** or **+ Todoist**. → [Accounts and calendars](Accounts-and-calendars)
 5. **Start with Windows.** Right-click Brim's icon in the notification area (next to the clock) and tick **Start with Windows**.
 
 ## Brim's icon in the notification area
@@ -31,6 +31,7 @@ Brim lives next to the clock, in the notification area (you may find it under th
 - **Right-click**: the menu, with
   - **Show the bar**
   - **Pin the bar to the edge**, **Pinned: reserve screen space**, **Left edge** / **Right edge**
+  - **Settings…** — see [Settings](Settings)
   - **Accounts and calendars…**
   - **Start with Windows**
   - the update items (see [Updates](Updates))

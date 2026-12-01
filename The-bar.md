@@ -35,6 +35,7 @@ Click the **Brim logo** at the top of the bar, or right-click anywhere on the ba
 | **News, tips and updates ↗** | opens [brim.ghiboz.com](https://brim.ghiboz.com) |
 | **Move to left edge / right edge** | |
 | **Pinned: reserve screen space** | see above |
+| **Settings…** | all the options, see [Settings](Settings) |
 | **Quit Brim** | |
 
 ## Panels

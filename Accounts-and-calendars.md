@@ -2,7 +2,7 @@
 
 Brim reads your events and tasks from the services you already use. It only **reads** (the one exception: ticking a Todoist task completes it), and passwords and tokens stay **encrypted on your PC**.
 
-Open the window from the **⚙** in the Calendar panel, or from the notification area menu → **Accounts and calendars…**
+They're in the **Calendars and tasks** page of the [Settings](Settings): click the **⚙** in the Calendar panel, or choose **Accounts and calendars…** in the notification area menu.
 
 ## Adding an account
 
@@ -37,6 +37,15 @@ Your **personal API token**: Todoist → **Settings → Integrations → Develop
 
 Every account lists its calendars (or, for Todoist, its projects) with a checkbox: tick the ones you want in Brim. The change is immediate.
 
+## Turning an account off
+
+Each account has a **checkbox in its header**. Untick it to turn the whole account off:
+
+- its events or tasks disappear from Brim, and nothing is downloaded from it;
+- its card shows "turned off", and its calendars or projects are hidden — but **kept as they are**.
+
+Tick it again and everything comes back, with the same calendars and projects chosen. Handy for a work account during the holidays, or a second Todoist you only use sometimes.
+
 ## Colors
 
 Each calendar or project has a **colored dot** on the right. Click it to:
@@ -53,7 +62,7 @@ The **bin** next to an account's name signs it out and deletes its saved tokens.
 
 ## Problems
 
-If an account can't be read (expired password, revoked access, no connection), the calendar's bottom line says so and this window shows the error next to the account. Usually removing it and adding it again fixes it.
+If an account can't be read (expired password, revoked access, no connection), the calendar's bottom line says so and the Settings page shows the error next to the account. Usually removing it and adding it again fixes it.
 
 ## Where it's saved
 

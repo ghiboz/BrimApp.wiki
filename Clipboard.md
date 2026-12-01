@@ -27,7 +27,9 @@ The **★** on an item makes it a favorite: favorites **never expire**. The ★ 
 
 ## How much it keeps
 
-The last **500** items, favorites aside. Older ones are removed as new ones arrive.
+By default the last **500** items, favorites aside: when there are more, the **oldest are deleted**.
+
+To change it: the **⚙** in the Clipboard panel (or [Settings](Settings) → **Clipboard**) → choose **100, 250, 500, 1,000, 2,000**, or type another number (from 10 to 10,000) and press **Apply**. A lower number deletes the oldest items right away.
 
 ## Clearing it
 

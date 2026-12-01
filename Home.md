@@ -31,6 +31,7 @@ It runs on **Windows 10 (2004) and Windows 11**, and everything stays **on your 
 
 ## Good to know
 
+- [Settings](Settings) — all the options in one window
 - [Keyboard shortcuts](Keyboard-shortcuts)
 - [Updates](Updates)
 - [Privacy and your data](Privacy-and-data)

@@ -6,7 +6,7 @@ Events without a place, or with a video call / "Online" as their location, are s
 
 ## Setting it up
 
-Open the Calendar and click the **🚗** at the top (or "When should you leave? Set up travel time" under the next event).
+Open the Calendar and click the **🚗** at the top (or "When should you leave? Set up travel time" under the next event): the [Settings](Settings) open on **Travel time**. When you're done, press **Save** (**Undo changes** puts back what was saved).
 
 ### 1. A TomTom key (free)
 

@@ -1,0 +1,34 @@
+# Settings
+
+All of Brim's settings are in one window, with a page for each subject on the left.
+
+## Opening it
+
+- **Bar menu** (click the Brim logo, or right-click the bar) → **Settings…**
+- **Notification area menu** (right-click Brim's icon next to the clock) → **Settings…**
+- From a tool, with its **gear** or options button — the window opens directly on that tool's page:
+
+| Where | Opens |
+|---|---|
+| Calendar → ⚙ | Calendars and tasks |
+| Calendar → 🚗 (or "Set up travel time") | Travel time |
+| Clipboard → ⚙ | Clipboard |
+| Recorder → ⚙ | Recorder |
+| Library → **Options…** | Library |
+| Notification area → **Accounts and calendars…** | Calendars and tasks |
+
+If the window is already open, it comes to the front on the page you asked for.
+
+## The pages
+
+| Page | What's there |
+|---|---|
+| **General** | edge of the screen (left / right), **Pin the bar**, **Pinned: reserve screen space**, **Start with Windows**; the version you're running and the links to the website and this guide |
+| **Calendars and tasks** | your Google, iCloud, iCal and Todoist accounts: add, **turn on/off**, choose calendars and projects, colors, remove → [Accounts and calendars](Accounts-and-calendars) |
+| **Travel time** | TomTom key, starting point, how you travel, margin → [Travel time](Travel-time) |
+| **Clipboard** | how many items to keep → [Clipboard](Clipboard) |
+| **Recorder** | microphone, **Also record system audio**, **Also the devices other apps use**, the recordings folder → [Recorder](Recorder) |
+| **Library** | automatic transcription and summaries, who speaks, graphics card, language, models → [Library and transcripts](Library-and-transcripts) |
+| **Updates** | **Update automatically**, **Check now**, and the update ready to install → [Updates](Updates) |
+
+Most settings apply **as soon as you change them**. The Travel time page has **Save** and **Undo changes**, because it holds a key and an address.
