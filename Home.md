@@ -20,6 +20,7 @@ It runs on **Windows 10 (2004) and Windows 11**, and everything stays **on your 
 | 📅 [Calendar](Calendar) | Today and the next days from Google, iCloud, iCal and Todoist, in one timeline |
 | 🔑 [Accounts and calendars](Accounts-and-calendars) | Connecting your calendars and tasks, choosing what to see, colors |
 | 🚗 [Travel time](Travel-time) | When to leave for events with an address |
+| 🌤️ [Weather](Weather) | Now, the next 24 hours with temperature and rain charts, and 7 days |
 | ⏱️ [Countdown](Countdown) | Timers with a label and an end time |
 | 🎵 [Now playing](Now-playing) | What's playing in any app, with controls and a spectrum |
 | 📋 [Clipboard](Clipboard) | Everything you copy, text and images, searchable |

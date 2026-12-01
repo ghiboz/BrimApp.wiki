@@ -36,6 +36,7 @@ Only for what you ask it to do:
 |---|---|---|
 | Calendars and tasks | Google, iCloud, iCal addresses, Todoist | your sign-in, to read events and tasks; ticking a task completes it in Todoist |
 | Travel time | TomTom | starting point and destination of events with an address |
+| Weather | Open-Meteo | the coordinates of the chosen place (or of where you are); the city name when you search a place |
 | Directions | Google Maps, in your browser | only when you click the button |
 | Models | Hugging Face, GitHub | a download, the first time you use them |
 | Updates | GitHub | a check of the latest release, then the download |

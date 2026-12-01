@@ -8,6 +8,7 @@
 - [Calendar](Calendar)
   - [Accounts and calendars](Accounts-and-calendars)
   - [Travel time](Travel-time)
+- [Weather](Weather)
 - [Countdown](Countdown)
 - [Now playing](Now-playing)
 - [Clipboard](Clipboard)

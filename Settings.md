@@ -12,6 +12,7 @@ All of Brim's settings are in one window, with a page for each subject on the le
 |---|---|
 | Calendar → ⚙ | Calendars and tasks |
 | Calendar → 🚗 (or "Set up travel time") | Travel time |
+| Weather → ⚙ (or "Choose a place") | Weather |
 | Clipboard → ⚙ | Clipboard |
 | Recorder → ⚙ | Recorder |
 | Library → **Options…** | Library |
@@ -26,6 +27,7 @@ If the window is already open, it comes to the front on the page you asked for.
 | **General** | edge of the screen (left / right), **Pin the bar**, **Pinned: reserve screen space**, **Start with Windows**; the version you're running and the links to the website and this guide |
 | **Calendars and tasks** | your Google, iCloud, iCal and Todoist accounts: add, **turn on/off**, choose calendars and projects, colors, remove → [Accounts and calendars](Accounts-and-calendars) |
 | **Travel time** | TomTom key, starting point, how you travel, margin → [Travel time](Travel-time) |
+| **Weather** | the place (search a city), **Use my current location**, °C / °F → [Weather](Weather) |
 | **Clipboard** | how many items to keep → [Clipboard](Clipboard) |
 | **Recorder** | microphone, **Also record system audio**, **Also the devices other apps use**, the recordings folder → [Recorder](Recorder) |
 | **Library** | automatic transcription and summaries, who speaks, graphics card, language, models → [Library and transcripts](Library-and-transcripts) |
