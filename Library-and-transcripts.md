@@ -34,6 +34,7 @@ You choose them in the options (see below). With a graphics card, transcription 
 
 - Each passage has its **time**: **click it to listen from there**. The passage being played is highlighted.
 - **▶** plays / pauses, **copy** copies the text (`[1:23] Marco: …`), 📂 shows the file in its folder.
+- **Click the title to give the call a name** (e.g. "Sprint review"): Enter saves, Esc cancels. If the calendar has an event at that time, its name is suggested. The name shows in the list and in the search results.
 - **Esc** goes back to the list.
 
 ### Who speaks
@@ -55,6 +56,18 @@ The **Summary** tab shows the summary of the conversation, in four parts: **Summ
 - Long conversations are summarized in parts, then as a whole.
 - **Copy** in this tab copies the summary (Markdown).
 
+### Archive
+
+Once a call is summarized, you may no longer need the audio, which takes most of the space (the text is a few KB). The **archive** button (🗄) at the top of the transcript:
+
+1. asks for a **name** (the calendar event's, if there is one);
+2. **Keep the transcript too** (on by default): you can still search it and summarize again. Off: only the summary stays;
+3. **Archive**: the audio goes to the **Recycle Bin**; name, summary, who spoke and (if kept) the transcript stay in the Library.
+
+Archived calls stay in the list, marked **Archived**, without the play button; their passages can be read and searched but not listened to.
+
+To do it automatically: [Settings](Settings) → **Library** → **Archive summarized calls automatically**: after 7, 30 or 90 days (the transcript is kept). Only summarized calls are archived.
+
 ## Search
 
 The search box looks inside **all transcripts**: words match as the beginning of a word, accents don't matter. Each result shows the recording, the time and the speaker; **click it to open the transcript and listen from that point**.
@@ -72,6 +85,7 @@ The search box looks inside **all transcripts**: words match as the beginning of
 | **Language** | Auto, Italiano, English |
 | **Speech** | Accurate / Light |
 | **Summaries** | Accurate / Light |
+| **Archive summarized calls automatically** | Never (default), after 7, 30 or 90 days — see [Archive](#archive) |
 | **Delete unused models (… GB)** | appears when there are downloaded models you no longer use; click twice to confirm |
 
 ## Where it's saved

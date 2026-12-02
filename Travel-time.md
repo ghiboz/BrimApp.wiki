@@ -41,8 +41,9 @@ Minutes to add, to park, to find the room, to have a coffee. The trip in the tim
 
 ## How fresh is it
 
-- Only events in the next **18 hours** get a time.
-- An estimate is kept for **15 minutes**, then recalculated with the current traffic (after an error, it retries after 5 minutes).
+- Events of the **next 8 days** get a time: open a day in the calendar to see when to leave.
+- In the next **18 hours** the time follows the traffic expected now; it's kept for **15 minutes**, then recalculated (after an error, it retries after 5 minutes).
+- Further out it's the **typical traffic** of that day and hour, shown with **≈** (e.g. "≈ 25 min by car"), recalculated every 6 hours. As the event gets closer, the ≈ goes away and the time becomes precise.
 - If you should have left more than **30 minutes** ago (an event you're clearly following from home, like a race on TV), Brim shows nothing.
 - The label checks the events of the next 4 hours every 20 seconds.
 
