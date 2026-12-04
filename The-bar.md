@@ -33,6 +33,7 @@ Click the **Brim logo** at the top of the bar, or right-click anywhere on the ba
 |---|---|
 | **Brim 0.x.y.z** | the version you're running |
 | **News, tips and updates ↗** | opens [brim.ghiboz.com](https://brim.ghiboz.com) |
+| **What's new in 0.x ↗** | opens the [release](https://github.com/ghiboz/BrimApp/releases) of the version you're running on GitHub, with what changed |
 | **Move to left edge / right edge** | |
 | **Pinned: reserve screen space** | see above |
 | **Settings…** | all the options, see [Settings](Settings) |

@@ -4,7 +4,7 @@ Brim **updates itself** from the [releases on GitHub](https://github.com/ghiboz/
 
 ## How it works
 
-1. A minute after it starts, and then every 6 hours, Brim checks whether there's a newer version.
+1. 15 seconds after it starts, and then **every 3 hours** (Brim usually stays open for days), Brim checks whether there's a newer version.
 2. If there is, it **downloads it in the background** next to `Brim.exe` and checks that it's intact (SHA-256 published by GitHub).
 3. A notification says **"Brim 0.x is ready"**. From here:
    - **do nothing**: the new version is installed **when you quit Brim** (or shut down the PC), and starts next time;
@@ -24,6 +24,8 @@ Right-click Brim's icon in the notification area:
 | **Download the update (0.x)** | when automatic updates are off |
 | **Check for updates** | checks now and tells you the result |
 | **Update automatically** | on by default; off = Brim only tells you that there's a new version |
+
+When a new version is ready, a **blue dot** appears on the **Brim logo** at the top of the bar, and the bar's menu (click the logo) has **Restart to update to 0.x** at the top: you don't need to look for the icon next to the clock.
 
 The same controls are in [Settings](Settings) → **Updates**: **Update automatically**, **Check now**, and **Restart to update** when a new version is ready.
 
