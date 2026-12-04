@@ -39,7 +39,9 @@ Only for what you ask it to do:
 | Weather | Open-Meteo | the coordinates of the chosen place (or of where you are); the city name when you search a place |
 | Directions | Google Maps, in your browser | only when you click the button |
 | Models | Hugging Face, GitHub | a download, the first time you use them |
-| Updates | GitHub | a check of the latest release, then the download |
+| Updates | GitHub | a check of the latest release (shortly after start, then every 3 hours), then the download; nothing about you |
+
+**No crash reports and no telemetry**: if Brim runs into an error it shows it on screen and sends nothing.
 
 You can disconnect any account from **Settings → Calendars and tasks**, remove the TomTom key from **Travel time**, and turn off automatic updates from the notification area menu.
 

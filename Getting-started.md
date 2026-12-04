@@ -13,7 +13,10 @@
    > Avoid `Program Files`: Brim updates itself by replacing its own exe, and there it can't (see [Updates](Updates)).
 3. Double-click it. There is **nothing to install**: .NET is already inside the exe.
 
-The first time, Windows may show a blue **"Windows protected your PC"** window (SmartScreen), because the exe is not signed yet. Click **More info → Run anyway**. It happens only once.
+The first time, Windows may show a blue **"Windows protected your PC"** window (SmartScreen). It doesn't mean Windows found anything suspicious: the exe has no paid code-signing certificate (yet) and is new, so Windows doesn't know it. Click **More info → Run anyway**. It happens only once.
+
+- Download Brim only from the [releases page](https://github.com/ghiboz/BrimApp/releases) or from [brim.ghiboz.com](https://brim.ghiboz.com). The release shows the SHA-256 fingerprint of `Brim.exe`; you can also scan it on VirusTotal.
+- [Updates](Updates) don't bring the warning back: Brim downloads the new version itself and checks its fingerprint before installing it.
 
 ## The essentials in five minutes
 
