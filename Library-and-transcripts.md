@@ -44,6 +44,7 @@ With **Recognize who speaks** on, the transcript shows a **name above the passag
 - **You**: recognized from the separate tracks of the [Recorder](Recorder) — when your microphone is speaking and the call is quiet, it's you. This works even when you talk over the others.
 - **Person 2, Person 3…**: the other voices, told apart by the voice models.
 - **Click a name to rename it** (e.g. "Marco") for the whole recording: Enter saves, Esc cancels. Names show in search results and in the copied text too.
+- Sometimes the voice models split **one person in two**. If you give a voice a name another voice already has, Brim asks whether they're the **same person**: **Same person: merge** joins their passages under one name and one color; **Two different people** keeps them apart.
 
 > The best results come from calls recorded with **headphones**: with speakers, your microphone also hears the others.
 

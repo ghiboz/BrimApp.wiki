@@ -41,7 +41,9 @@ Click the **Brim logo** at the top of the bar, or right-click anywhere on the ba
 
 ## Panels
 
-Clicking a tool's icon opens its **panel** next to the bar, aligned with the icon; the open tool has a small marker. A panel closes with **Esc**, with a click outside, or by clicking the icon again. Some panels grow with their content (the calendar, for example) up to the height of the screen, then scroll.
+Clicking a tool's icon opens its **panel** next to the bar, aligned with the icon; the open tool has a small marker. A panel closes with **Esc**, with a click outside, or by clicking the icon again.
+
+**Keep a panel open**: move the mouse over it and click the small **pin** in its top-right corner. Now it stays visible when you click elsewhere (e.g. Now playing while you work); the bar stays open with it. Opening another tool, **Esc** or the pin again close it. Some panels grow with their content (the calendar, for example) up to the height of the screen, then scroll.
 
 ## The labels next to the bar
 
