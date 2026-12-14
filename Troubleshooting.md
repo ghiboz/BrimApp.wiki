@@ -30,7 +30,7 @@ If Brim was started **as administrator** (for example from a terminal opened as 
 ## Calendar
 
 **An account shows an error**
-The password or the access may have expired, or been revoked. Open **Settings → Calendars and tasks**, remove the account and add it again. For iCloud you need an **app-specific password**, not your Apple ID password. See [Accounts and calendars](Accounts-and-calendars).
+The password or the access may have expired, or been revoked. For Google, click **Sign in again** under the account in **Settings → Calendars and tasks** (it happens about once a week until Brim is verified by Google). For the others, remove the account and add it again. For iCloud you need an **app-specific password**, not your Apple ID password. See [Accounts and calendars](Accounts-and-calendars).
 
 **An event is missing**
 Check that its calendar is ticked in **Settings → Calendars and tasks**, then press **↻**. Brim refreshes every 5 minutes.

@@ -64,6 +64,8 @@ The **bin** next to an account's name signs it out and deletes its saved tokens.
 
 If an account can't be read (expired password, revoked access, no connection), the calendar's bottom line says so and the Settings page shows the error next to the account. Usually removing it and adding it again fixes it.
 
+**Google asks you to sign in again?** Until Google finishes verifying Brim, it makes the sign-in last about a week. Click **Sign in again** under the account: the browser opens, you confirm, and the account keeps its calendars and colors. To avoid it altogether, you can add a Google calendar with its **secret address in iCal format** (Google Calendar → the calendar's settings → Integrate calendar) using **+ iCal calendar**: that link doesn't expire.
+
 ## Where it's saved
 
 The list of accounts is in `%LOCALAPPDATA%\Brim\accounts.json` (Google's sign-in in the `Tokens` folder), with passwords and tokens encrypted by Windows for your user only (DPAPI). See [Privacy and your data](Privacy-and-data).
