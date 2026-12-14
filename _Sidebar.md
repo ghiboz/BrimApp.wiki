@@ -9,6 +9,7 @@
   - [Accounts and calendars](Accounts-and-calendars)
   - [Travel time](Travel-time)
 - [Weather](Weather)
+- [Meetings](Meetings)
 - [Countdown](Countdown)
 - [Now playing](Now-playing)
 - [Clipboard](Clipboard)
