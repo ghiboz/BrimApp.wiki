@@ -21,6 +21,8 @@
 
 **More**
 - [Settings](Settings)
+- [Plugins](Plugins)
+  - [Writing a plugin](Writing-a-plugin)
 - [Keyboard shortcuts](Keyboard-shortcuts)
 - [Updates](Updates)
 - [Privacy and your data](Privacy-and-data)

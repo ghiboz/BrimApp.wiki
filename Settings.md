@@ -32,6 +32,7 @@ If the window is already open, it comes to the front on the page you asked for.
 | **Clipboard** | how many items to keep → [Clipboard](Clipboard) |
 | **Recorder** | microphone, **Also record system audio**, **Also the devices other apps use**, the recordings folder → [Recorder](Recorder) |
 | **Library** | automatic transcription and summaries, who speaks, graphics card, language, models, automatic archiving → [Library and transcripts](Library-and-transcripts) |
+| **Plugins** | the plugins found, on/off, their folders → [Plugins](Plugins) |
 | **Updates** | **Update automatically**, **Check now**, and the update ready to install → [Updates](Updates) |
 
 Most settings apply **as soon as you change them**. The Travel time page has **Save** and **Undo changes**, because it holds a key and an address.
