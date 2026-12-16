@@ -6,7 +6,7 @@ The bar is a floating "pill" on the edge of the screen, with a glass effect on W
 
 - **Show**: move the mouse to the edge and **rest it there** a moment. It doesn't appear while you just pass by, while you're dragging something (like a scroll bar), or while an app is full screen.
 - **Hide**: move the mouse away; it slides out after a short delay.
-- **The handle**: while the bar is hidden, a thin blue line near the edge marks where it will appear. The mouse passes through it, so it never steals a click.
+- **The handle**: while the bar is hidden, a thin blue line near the edge marks where it will appear. The mouse passes through it, so it never steals a click. Its **thickness** and **color** are in [Settings](Settings) → General → **Hidden bar: the line on the edge**.
 - **From anywhere**: click Brim's icon in the notification area.
 
 > Dragging files? Rest a little longer on the edge: the bar appears and you can drop them on it (see [File tray](File-tray)).
