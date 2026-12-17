@@ -1,10 +1,31 @@
-# Countdown
+# Clock and countdown
+
+The **Clock** button on the bar has the countdown, and from there (or from **Settings → Clock**) the clock
+on the desktop.
+
+## Clock on the desktop
+
+A big clock drawn on the desktop: behind all the windows, and the mouse goes through it (you click what
+is under it). It shows hours and minutes only — no seconds, no blinking colon — so it changes once a
+minute. In **Settings → Clock**:
+
+- **Show the clock on the desktop**, on or off;
+- **Monitor** (with more than one): the main one or another;
+- **Position**: the corner (↖ ↗ ↙ ↘) and **X / Y**, the distance from it in pixels — type it, or use
+  ▲ ▼ (or the Up / Down keys; with Shift, 10 at a time): the clock moves as you change it. Negative values
+  go past the corner, for example over the taskbar (never off the monitor). The clock stays
+  anchored to its corner: on the right, when it becomes wider (9:59 → 10:00) it grows to the left;
+- **Font**: a few ready, or any font installed (type its name);
+- **Size**, **Color** (or #RRGGBB), **Transparency**;
+- **Show the date** under the time, and a **shadow** to read it on a light wallpaper.
+
+## Countdown
 
 Timers for the oven, a break, a focus session or "the meeting starts at 16:45".
 
 ## Starting one
 
-Open **Countdown** from the bar and either:
+Open **Clock** from the bar and either:
 
 - click a **preset**: 1, 5, 10, 15, 25, 30, 45 min or 1 hour;
 - type a **duration** and press **Start** (or Enter) — `20` (minutes), `1h30`, `4:30` (4 min 30 s), `90s`;

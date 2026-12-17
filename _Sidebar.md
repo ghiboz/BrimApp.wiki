@@ -10,7 +10,7 @@
   - [Travel time](Travel-time)
 - [Weather](Weather)
 - [Meetings](Meetings)
-- [Countdown](Countdown)
+- [Clock and countdown](Countdown)
 - [Now playing](Now-playing)
 - [Clipboard](Clipboard)
 - [Journal](Journal)

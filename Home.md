@@ -22,7 +22,7 @@ It runs on **Windows 10 (2004) and Windows 11**, and everything stays **on your 
 | 🚗 [Travel time](Travel-time) | When to leave for events with an address |
 | 📞 [Meetings](Meetings) | Your calls (Meet, Teams, Zoom, Discord…) with Join and a reminder before they start |
 | 🌤️ [Weather](Weather) | Now, the next 24 hours with temperature and rain charts, and 7 days |
-| ⏱️ [Countdown](Countdown) | Timers with a label and an end time |
+| ⏱️ [Clock and countdown](Countdown) | A clock on the desktop; timers with a label and an end time |
 | 🎵 [Now playing](Now-playing) | What's playing in any app, with controls and a spectrum |
 | 📋 [Clipboard](Clipboard) | Everything you copy, text and images, searchable |
 | 📓 [Journal](Journal) | One Markdown page a day, with images |
