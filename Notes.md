@@ -7,6 +7,9 @@ Sticky notes on the desktop, like paper ones: always in view, in the classic col
 Open **Notes** on the bar and click **+ New**: a yellow note appears in the middle of the screen, ready to
 write. From a note, **⋯ → New note** makes another one.
 
+How a new note starts (color, pin, transparency) is in **Settings → Notes**: by default yellow, not
+pinned, 70%.
+
 ## The bar of the note
 
 On top of each note there is its **title**: the one you give it (double-click the bar, or **⋯ → Title…**)
