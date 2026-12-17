@@ -14,6 +14,7 @@
 - [Now playing](Now-playing)
 - [Clipboard](Clipboard)
 - [Journal](Journal)
+- [Notes](Notes)
 - [File tray](File-tray)
 - [Recorder](Recorder)
 - [Library and transcripts](Library-and-transcripts)

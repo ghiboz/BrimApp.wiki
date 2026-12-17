@@ -26,6 +26,7 @@ It runs on **Windows 10 (2004) and Windows 11**, and everything stays **on your 
 | 🎵 [Now playing](Now-playing) | What's playing in any app, with controls and a spectrum |
 | 📋 [Clipboard](Clipboard) | Everything you copy, text and images, searchable |
 | 📓 [Journal](Journal) | One Markdown page a day, with images |
+| 🗒️ [Notes](Notes) | Sticky notes on the desktop, pinned on top or behind the windows |
 | 📁 [File tray](File-tray) | A place to drop files for a moment |
 | 🎙️ [Recorder](Recorder) | Microphone and system audio, Discord calls included |
 | 📝 [Library and transcripts](Library-and-transcripts) | Transcripts, who speaks when, summaries |
