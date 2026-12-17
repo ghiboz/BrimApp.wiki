@@ -24,7 +24,7 @@ If the window is already open, it comes to the front on the page you asked for.
 
 | Page | What's there |
 |---|---|
-| **General** | edge of the screen (left / right), **Pin the bar**, **Pinned: reserve screen space**, **Start with Windows**, **Hidden bar: the line on the edge** (thickness 3–12 px and color, also as #RRGGBB), **Bar and panels** (Glass, Frosted, Dense, Solid: how see-through they are); the version you're running and the links to the website and this guide |
+| **General** | edge of the screen (left / right), **Monitor** (with more than one: follow the mouse, or a chosen one), **Pin the bar**, **Pinned: reserve screen space**, **Start with Windows**, **Hidden bar: the line on the edge** (thickness 3–12 px and color, also as #RRGGBB), **Bar and panels** (Glass, Frosted, Dense, Solid: how see-through they are); the version you're running and the links to the website and this guide |
 | **Calendars and tasks** | your Google, iCloud, iCal and Todoist accounts: add, **turn on/off**, choose calendars and projects, colors, remove → [Accounts and calendars](Accounts-and-calendars) |
 | **Travel time** | TomTom key, starting point, how you travel, margin → [Travel time](Travel-time) |
 | **Meetings** | the reminder before a call: Off, 2, 5, 10 (default) or 15 minutes → [Meetings](Meetings) |

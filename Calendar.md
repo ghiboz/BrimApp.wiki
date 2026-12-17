@@ -34,6 +34,7 @@ Under the card, the day in order:
 
 - **Overlapping events** don't hide each other: they run on **side-by-side tracks**, like the branches of a git graph (up to 4). Each event keeps the first free track from its start to its end; a trip to an event uses the same track as its event.
 - Click an **event** to open it in its calendar (a plain iCal feed without a link opens the video call, if any).
+- **Remind me**: hover an event still to come and click the **bell** 🔔 on the right: choose **At start**, **5**, **10**, **15**, **30** minutes or **1 h before**. The bell stays blue on that event. When it's time, a label appears next to the bar with a sound — **"Starts in 10 min · Dentist"**, then **"Starting now"** — click it to close it. **No reminder** in the same menu removes it. (Calls already have their own reminder: see [Meetings](Meetings).)
 - Click a **task** to open it in Todoist.
 - **Tick a task** (hover the square: a check appears) to **complete it in Todoist**. It disappears right away; if Todoist refuses, it comes back with the reason. Recurring tasks come back with their next date.
 - Up to 12 rows; the rest is summed up as **"and N more later"**.

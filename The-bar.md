@@ -25,6 +25,11 @@ You'll find the option in the bar's menu and in the notification area menu.
 
 Right-click the bar (or click the **Brim logo** at the top) and choose **Move to left edge** / **Move to right edge**. It works on the outer edge of any monitor.
 
+**More than one monitor**: [Settings](Settings) → General → **Monitor**.
+
+- **Follow the mouse** (default): hidden, the bar opens on the monitor whose outer edge you rest the mouse on; pinned, it stays on the **main** monitor.
+- **1, 2, 3…** (numbered left to right, with their resolution): the bar always stays on that monitor, even when Windows moves windows around (a monitor switched off, a resolution change). If that monitor is not connected, the bar uses the main one until it comes back. Hidden, it opens on that monitor's edge even if another monitor is beyond it: the line on the edge shows where to rest the mouse.
+
 ## The bar's menu
 
 Click the **Brim logo** at the top of the bar, or right-click anywhere on the bar:
